@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/patients/
+data/medical_records.db
+data/chroma_db/
+.vscode/
+.idea/
+.DS_Store
